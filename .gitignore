@@ -1,0 +1,4 @@
+*.bak
+_shot/
+node_modules/
+__pycache__/
